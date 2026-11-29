@@ -30,6 +30,7 @@ adguard.k0rap.com
 adguard.konikoni428.com
 adguard.kss.ovh
 adguard.lista.my.id
+adguard.londonwebnerd.cloud
 adguard.marto.si
 adguard.mattiafenzi.uk
 adguard.mrmartian.co
@@ -125,6 +126,7 @@ dns.hugo0.moe
 dns.huseynov.work
 dns.huyhoangit.net
 dns.hypercute.eu
+dns.iamninja.ru
 dns.ian.rocks
 dns.indust.me
 dns.indybanipal.com
@@ -136,6 +138,7 @@ dns.janl.eu
 dns.joaofidelix.com.br
 dns.keke125.com
 dns.lashes-brow.ru
+dns.lgprk.com
 dns.lightmaster.pw
 dns.linkr.ninja
 dns.mandre.dev
@@ -356,7 +359,6 @@ pihole4.hoerli.net
 please.dontsteal.my.id
 pope.cnblw.me
 privacydns.go6lab.si
-puredns.org
 rdu01.dnscry.pt
 resolver-eu.lelux.fi
 resolver.noaddns.com

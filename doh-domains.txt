@@ -40,7 +40,6 @@ adguard.jfchenier.ca
 adguard.kantinyoyok.xyz
 adguard.kiboko.it
 adguard.lege.despagne.net
-adguard.londonwebnerd.cloud
 adguard.meddy94.de
 adguard.onlyfriends.info
 adguard.piekacz.pl
@@ -270,7 +269,6 @@ dns.horcrux.vip
 dns.hostux.net
 dns.hotta.page
 dns.hujiayucc.cn
-dns.iamninja.ru
 dns.ihaveacloud.com
 dns.ikataruto.com
 dns.iki.my.id
@@ -302,7 +300,6 @@ dns.l337.site
 dns.labnekotest.site
 dns.lars-lehmann.net
 dns.levonet.sk
-dns.lgprk.com
 dns.lista.my.id
 dns.lobbygod.com
 dns.lsho.top
@@ -783,6 +780,7 @@ public-dns-a.dns.sb
 public-dns-b.dns.sb
 public.dns.iij.jp
 punono.duckdns.org
+puredns.org
 qlf-doh.inria.fr
 qual.cuprum.ru
 query.hdns.io
