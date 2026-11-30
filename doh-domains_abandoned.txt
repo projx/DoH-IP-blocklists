@@ -70,6 +70,7 @@ cloud.198.games
 console.carestyle.org
 cossxiu.ga
 cvt-ic-us-adns-001.clearviewtechnology.net
+cynntex.fun
 de.adhole.org
 de.teradns.org
 dfw01.dnscry.pt
@@ -126,7 +127,6 @@ dns.hugo0.moe
 dns.huseynov.work
 dns.huyhoangit.net
 dns.hypercute.eu
-dns.iamninja.ru
 dns.ian.rocks
 dns.indust.me
 dns.indybanipal.com
@@ -138,7 +138,6 @@ dns.janl.eu
 dns.joaofidelix.com.br
 dns.keke125.com
 dns.lashes-brow.ru
-dns.lgprk.com
 dns.lightmaster.pw
 dns.linkr.ninja
 dns.mandre.dev
