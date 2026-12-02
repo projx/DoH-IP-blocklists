@@ -20,7 +20,6 @@ adguard-ironhide.ultima-thule.ru
 adguard-server.cf
 adguard.ambiya.net
 adguard.avdkishore.dev
-adguard.beliefanx.cn
 adguard.cloudmini.net
 adguard.dekonix.ru
 adguard.dessoi.cloud
@@ -30,6 +29,7 @@ adguard.k0rap.com
 adguard.konikoni428.com
 adguard.kss.ovh
 adguard.lista.my.id
+adguard.londonwebnerd.cloud
 adguard.marto.si
 adguard.mattiafenzi.uk
 adguard.mrmartian.co
