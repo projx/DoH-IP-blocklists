@@ -231,6 +231,7 @@ dns.dotnet.win
 dns.eddi.net
 dns.edison42.dev
 dns.elemental.software
+dns.enzonix.com
 dns.eu-frankfurt-1.oraclecloud.com
 dns.expert
 dns.extrawdw.net
