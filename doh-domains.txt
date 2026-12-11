@@ -123,6 +123,7 @@ comss.ru
 crypto.sx
 cube.neubsi.at
 cvt01.dnscry.pt
+cynntex.fun
 d.adguard-dns.com
 d.apemlegit.my.id
 d.toairs.com
@@ -230,6 +231,7 @@ dns.doh.best
 dns.dotnet.win
 dns.dyn1.de
 dns.eddi.net
+dns.edgy.network
 dns.edison42.dev
 dns.elemental.software
 dns.enzonix.com
