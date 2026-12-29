@@ -39,6 +39,7 @@ adguard.oms-ctr.ru
 adguard.sparshbajaj.me
 adguard.sscw.win
 adguard.wirimij.nl
+adguard1.jsanagustin.net
 adguardh.ga
 ag.hostme.co.il
 aihe.app
@@ -239,7 +240,6 @@ doh.morizt.id
 doh.nala.ru
 doh.neowutran.ovh
 doh.netweaver.uk
-doh.niyawe.de
 doh.no.ahadns.net
 doh.ny.ahadns.net
 doh.phdns1.lonet.org
