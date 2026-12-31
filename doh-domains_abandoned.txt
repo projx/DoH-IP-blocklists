@@ -33,6 +33,7 @@ adguard.lista.my.id
 adguard.londonwebnerd.cloud
 adguard.marto.si
 adguard.mattiafenzi.uk
+adguard.meddy94.de
 adguard.mrmartian.co
 adguard.nielsvoorn.nl
 adguard.oms-ctr.ru
@@ -72,7 +73,6 @@ cossxiu.ga
 cubedns.com
 cvt-ic-us-adns-001.clearviewtechnology.net
 cynntex.fun
-d2.shabi.icu
 de.adhole.org
 de.teradns.org
 dfw01.dnscry.pt
@@ -330,7 +330,6 @@ mainframe.dewed.de
 minilla.store
 msr177.com
 n0.eu
-nanopi.cybergroove.net
 naw01.dnscry.pt
 neatdns.ustclug.org
 nebula.tru.io
